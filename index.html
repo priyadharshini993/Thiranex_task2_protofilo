@@ -1,0 +1,106 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the personal portfolio of B.Priyadharshini, a web development student showcasing skills, projects and contact information.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#173b76">
+
+  <title>B.Priyadharshini | Home - Web Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="B.Priyadharshini portfolio home">
+        BP<span>.</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="visually-hidden">Toggle navigation menu</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="button button-outline" id="theme-toggle" type="button" aria-pressed="false">
+        🌙 Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1 id="hero-title">B.Priyadharshini</h1>
+        <p class="hero-role">Aspiring Web Developer</p>
+        <p class="intro">
+          I enjoy building clear, responsive and accessible websites.
+          Welcome to my portfolio, where you can learn about my skills
+          and explore my work.
+        </p>
+
+        <div class="button-row">
+          <a class="button" href="projects.html">View my projects</a>
+          <a class="button button-outline" href="contact.html">Contact me</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Portfolio highlights">
+        <div class="monogram" aria-hidden="true">BP</div>
+        <p class="card-label">MY FOCUS</p>
+        <h2>Thoughtful web experiences</h2>
+        <p>Semantic HTML · Responsive CSS · JavaScript</p>
+      </aside>
+    </section>
+
+    <section class="section container" aria-labelledby="highlights-title">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I DO</p>
+        <h2 id="highlights-title">A little about my work</h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="info-card">
+          <span class="card-number" aria-hidden="true">01</span>
+          <h3>Web structure</h3>
+          <p>I use meaningful HTML elements to create well-organized pages.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number" aria-hidden="true">02</span>
+          <h3>Responsive design</h3>
+          <p>I build layouts that adapt to mobile, tablet and desktop screens.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number" aria-hidden="true">03</span>
+          <h3>Accessibility</h3>
+          <p>I consider keyboard access, readable content and assistive technologies.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> B.Priyadharshini. All rights reserved.</p>
+      <p>Built with semantic HTML5 and accessibility in mind.</p>
+    </div>
+  </footer>
+</body>
+</html>
