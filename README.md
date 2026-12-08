@@ -1,5 +1,12 @@
 # Theranex Task 2 – Responsive Portfolio Website
 
+# Theranex Task 2 – Responsive Portfolio Website
+
+## 🌐 Live Website
+[Click here to view my portfolio](https://priyadharshini993.github.io/Thiranex_task2_protofilo/)
+
+
+
 ## Project Overview
 This project is an upgraded version of my personal portfolio website, developed as part of my Theranex Web Development Internship Task 2.
 
